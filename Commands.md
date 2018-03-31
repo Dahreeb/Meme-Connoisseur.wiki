@@ -1,59 +1,63 @@
 # Commands:
+Here is a complete list of commands with examples. Further documentation of the commands will be on another page.
 ## Meme Generation Commands:
 ### memegen walkthrough 
-Gives you a basic introduction to meme generator. Example: +memegen walkthrough
+Gives you a basic introduction to meme generator. `Example: +memegen walkthrough`
 
 ### memegen normal 
-Use an existing template to make a meme! Example: +memegen normal "test meme" "yas good"
+Use an existing template to make a meme! `Example: +memegen normal "test meme" "yas good"`
 
 ### memegen list 
-Get a list of ids of premade images. Example: +memegen list (0 or 1)
+Get a list of ids of premade images. `Example: +memegen list (0 or 1)`
 
 ### memegen test 
-Displays what image an id is linked to. Example: +memegen test
+Displays what image an id is linked to. `Example: +memegen test`
 
 ### memegen custom 
-Make your own spicy meme! Example: +memegen custom "test meme" "yas good" <link.jpg>
+Make your own spicy meme! Example: `+memegen custom "test meme" "yas good" <link.jpg>`
 
-community addid
-Add a cid to the community library. Example: +community addid testmeme jpg.jpg
+## Community Meme Generation Commands:
+### community addid
+Add a cid to the community library. `Example: +community addid testmeme jpg.jpg`
 
-community list 
+### community list 
 Displays a list of community submitted cids. Example: +community list 0
-memegen test - Displays what image a cid is linked to. Example: +community test
 
-community normal
-Create a meme from a community submitted template. Example: +community n "test meme" "yas good"
+### memegen test
+Displays what image a cid is linked to. `Example: +community test`
 
-pm reddit
-Get a random dish served by r/memes. Example: +pm_reddit
+### community normal
+Create a meme from a community submitted template. `Example: +community n "test meme" "yas good"`
 
-pm reddit_dank
-Get a random dish served by r/dankmemes. Example: +pm_reddit_dank
+### pm reddit
+Get a random dish served by r/memes. `Example: +pm_reddit`
 
-pm ifunny
-Get a random dish served by iFunny. Example: +pm_ifunny
+### pm reddit_dank
+Get a random dish served by r/dankmemes. `Example: +pm_reddit_dank`
 
-pm imgur
-Get a random dish served by Imgur. Example: +pm_imgur
+### pm ifunny
+Get a random dish served by iFunny. `Example: +pm_ifunny`
 
-pm memedroid
-Get a random dish served by Memedroid. Example: +pm_memedroid
+### pm imgur
+Get a random dish served by Imgur. `Example: +pm_imgur`
 
-meme
-This command is for the most adventurous people. Gets a random meme from a random service. Example: +meme
+### pm memedroid
+Get a random dish served by Memedroid. `Example: +pm_memedroid`
 
-reddit
-Get a random dish served by r/memes. Example: +reddit
+### meme
+This command is for the most adventurous people. Gets a random meme from a random service. `Example: +meme`
 
-reddit_dank
-Get a random dish served by r/dankmemes. Example: +reddit_dank
+### reddit
+Get a random dish served by r/memes. `Example: +reddit`
 
-ifunny
-Get a random dish served by iFunny. Example: +ifunny
+### reddit_dank
+Get a random dish served by r/dankmemes. `Example: +reddit_dank`
 
-imgur
-Get a random dish served by Imgur. Example: +imgur
+### ifunny
+Get a random dish served by iFunny. `Example: +ifunny`
 
-memedroid
-Get a random dish served by Memedroid. Example: +memedroid
+### imgur
+Get a random dish served by Imgur. `Example: +imgur`
+
+### memedroid
+Get a random dish served by Memedroid. `Example: +memedroid`
