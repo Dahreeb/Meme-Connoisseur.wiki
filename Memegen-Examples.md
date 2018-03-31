@@ -7,10 +7,10 @@ Not only can you use quotations to write out memes, you can also use camelCase o
 
 ![](https://i.gyazo.com/07ea7c0c7e16d9a7a10724c201357fa2.png)
 
-##Memegen List (PM)
+## Memegen List (PM)
 Prints a list of available templates. The unbolded term is referred to as the template 'id'. The command must be followed by either a 0 or a 1, otherwise, an error will occur. **Ids printed on this list are not supported by the _+community_ command.**
 
 ![](https://i.gyazo.com/21bcc04129e0298bbdc3bc4250d600f2.png)
 
-##Memegen Test (PM)
+## Memegen Test (PM)
 Allows the user to test ids. **Community added templates do not work with this command!**
