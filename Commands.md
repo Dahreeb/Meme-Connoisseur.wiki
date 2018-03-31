@@ -1,4 +1,3 @@
-# Commands:
 Here is a complete list of commands with examples. Further documentation of the commands will be on another page.
 ## Meme Generation Commands:
 ### memegen walkthrough 
@@ -29,6 +28,7 @@ Displays what image a cid is linked to. `Example: +community test`
 ### community normal
 Create a meme from a community submitted template. `Example: +community n "test meme" "yas good"`
 
+## PM Commands _(Regular commands do not work in PMs)_:
 ### pm reddit
 Get a random dish served by r/memes. `Example: +pm_reddit`
 
@@ -44,6 +44,7 @@ Get a random dish served by Imgur. `Example: +pm_imgur`
 ### pm memedroid
 Get a random dish served by Memedroid. `Example: +pm_memedroid`
 
+## Random Meme Commands:
 ### meme
 This command is for the most adventurous people. Gets a random meme from a random service. `Example: +meme`
 
